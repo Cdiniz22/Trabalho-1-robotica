@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iisy_moveit_config/launch/moveit_server.launch.py

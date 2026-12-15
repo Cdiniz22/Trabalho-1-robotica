@@ -1,0 +1,204 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+-- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+-- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- xacro: determining deps for: srdf/kr_arm.srdf.xacro ...
+-- Configuring done (4.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/diniz/t1_ws/build/kuka_kr_moveit_config
+[  2%] [34m[1mxacro: generating kr4_r600.srdf from srdf/kr_arm.srdf.xacro[0m
+[  4%] [34m[1mxacro: generating kr10_r1100_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[  7%] [34m[1mxacro: generating kr6_r900_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[  9%] [34m[1mxacro: generating kr10_r900_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 11%] [34m[1mxacro: generating kr10_r1100_3.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 14%] [34m[1mxacro: generating kr16_r2010_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 16%] [34m[1mxacro: generating kr16_r1100_3.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 21%] [34m[1mxacro: generating kr20_r1810_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 21%] [34m[1mxacro: generating kr7_r900_3.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 23%] [34m[1mxacro: generating kr13_r900_3.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 26%] [34m[1mxacro: generating kr16_r1610_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 28%] [34m[1mxacro: generating kr20_r1820_2_e.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 30%] [34m[1mxacro: generating kr6_r700_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 33%] [34m[1mxacro: generating kr8_r1440_2_arc_hw.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 35%] [34m[1mxacro: generating kr8_r2100_2_arc_hw.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 38%] [34m[1mxacro: generating kr12_r1450_3_hw.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 38%] Built target kuka_kr_moveit_config_kr10_r900_2
+[ 38%] Built target kuka_kr_moveit_config_kr4_r600
+[ 38%] Built target kuka_kr_moveit_config_kr16_r2010_2
+[ 38%] Built target kuka_kr_moveit_config_kr10_r1100_2
+[ 38%] Built target kuka_kr_moveit_config_kr16_r1610_2
+[ 38%] Built target kuka_kr_moveit_config_kr10_r1100_3
+[ 38%] Built target kuka_kr_moveit_config_kr16_r1100_3
+[ 38%] Built target kuka_kr_moveit_config_kr7_r900_3
+[ 38%] Built target kuka_kr_moveit_config_kr8_r1440_2_arc_hw
+[ 38%] Built target kuka_kr_moveit_config_kr6_r700_2
+[ 38%] Built target kuka_kr_moveit_config_kr8_r2100_2_arc_hw
+[ 38%] Built target kuka_kr_moveit_config_kr12_r1450_3_hw
+[ 38%] Built target kuka_kr_moveit_config_kr20_r1810_2
+[ 38%] Built target kuka_kr_moveit_config_kr20_r1820_2_e
+[ 40%] [34m[1mxacro: generating kr20_r3100.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 42%] [34m[1mxacro: generating kr30_r2100.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 45%] [34m[1mxacro: generating kr50_r2500.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 47%] [34m[1mxacro: generating kr50_r2100.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 50%] [34m[1mxacro: generating kr120_r2700_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 52%] [34m[1mxacro: generating kr70_r2100.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 54%] [34m[1mxacro: generating kr150_r3100_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 57%] [34m[1mxacro: generating kr210_r3100_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 61%] [34m[1mxacro: generating kr210_r2700_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 61%] [34m[1mxacro: generating kr240_r2900_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 64%] [34m[1mxacro: generating kr210_r3100_ultra.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 66%] [34m[1mxacro: generating kr240_r3330.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 69%] [34m[1mxacro: generating kr300_r2700_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 71%] [34m[1mxacro: generating kr210_r3300_2_k.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 71%] Built target kuka_kr_moveit_config_kr13_r900_3
+[ 71%] Built target kuka_kr_moveit_config_kr6_r900_2
+[ 73%] [34m[1mxacro: generating kr300_r2800_2_mt.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 76%] [34m[1mxacro: generating kr360_r2830.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 76%] Built target kuka_kr_moveit_config_kr20_r3100
+[ 76%] Built target kuka_kr_moveit_config_kr50_r2500
+[ 76%] Built target kuka_kr_moveit_config_kr50_r2100
+[ 76%] Built target kuka_kr_moveit_config_kr150_r3100_2
+[ 76%] Built target kuka_kr_moveit_config_kr70_r2100
+[ 76%] Built target kuka_kr_moveit_config_kr120_r2700_2
+[ 76%] Built target kuka_kr_moveit_config_kr240_r2900_2
+[ 76%] Built target kuka_kr_moveit_config_kr210_r3100_2
+[ 76%] Built target kuka_kr_moveit_config_kr210_r2700_2
+[ 76%] Built target kuka_kr_moveit_config_kr240_r3330
+[ 76%] Built target kuka_kr_moveit_config_kr30_r2100
+[ 76%] Built target kuka_kr_moveit_config_kr210_r3300_2_k
+[ 78%] [34m[1mxacro: generating kr500_r2800_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 80%] [34m[1mxacro: generating kr600_r2830.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 83%] [34m[1mxacro: generating kr560_r3100_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 85%] [34m[1mxacro: generating kr800_r2800_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 85%] Built target kuka_kr_moveit_config_kr210_r3100_ultra
+[ 88%] [34m[1mxacro: generating kr35_r1840_3_hw.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 90%] [34m[1mxacro: generating kr340_r3400_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 92%] [34m[1mxacro: generating kr210_r2700_extra.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 95%] [34m[1mxacro: generating kr35_r1840_3.srdf from srdf/kr_arm.srdf.xacro[0m
+[ 97%] [34m[1mxacro: generating kr640_r2800_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[100%] [34m[1mxacro: generating kr10_r1440_2.srdf from srdf/kr_arm.srdf.xacro[0m
+[100%] Built target kuka_kr_moveit_config_kr300_r2700_2
+[100%] Built target kuka_kr_moveit_config_kr300_r2800_2_mt
+[100%] Built target kuka_kr_moveit_config_kr360_r2830
+[100%] Built target kuka_kr_moveit_config_kr600_r2830
+[100%] Built target kuka_kr_moveit_config_kr35_r1840_3
+[100%] Built target kuka_kr_moveit_config_kr210_r2700_extra
+[100%] Built target kuka_kr_moveit_config_kr10_r1440_2
+[100%] Built target kuka_kr_moveit_config_kr500_r2800_2
+[100%] Built target kuka_kr_moveit_config_kr800_r2800_2
+[100%] Built target kuka_kr_moveit_config_kr560_r3100_2
+[100%] Built target kuka_kr_moveit_config_kr35_r1840_3_hw
+[100%] Built target kuka_kr_moveit_config_kr340_r3400_2
+[100%] Built target kuka_kr_moveit_config_kr640_r2800_2
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr4_r600.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr6_r700_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr6_r900_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr7_r900_3.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr8_r1440_2_arc_hw.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr8_r2100_2_arc_hw.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr10_r900_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr10_r1100_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr10_r1100_3.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr13_r900_3.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr16_r1100_3.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr12_r1450_3_hw.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr16_r1610_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr16_r2010_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr20_r1810_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr20_r1820_2_e.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr20_r3100.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr30_r2100.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr50_r2100.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr50_r2500.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr70_r2100.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr120_r2700_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr150_r3100_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr210_r2700_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr210_r3100_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr210_r3100_ultra.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr210_r3300_2_k.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr240_r2900_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr240_r3330.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr300_r2700_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr300_r2800_2_mt.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr360_r2830.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr500_r2800_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr560_r3100_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr600_r2830.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr800_r2800_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr35_r1840_3_hw.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr340_r3400_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr210_r2700_extra.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr35_r1840_3.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr640_r2800_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/urdf/kr10_r1440_2.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/chomp_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/kinematics.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/moveit_controllers.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/ompl_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/pilz_cartesian_limits.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/pilz_industrial_motion_planner_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/config/stomp_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/srdf/kr_arm.srdf.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/srdf/kr_arm_macro.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/launch/moveit_planning_fake_hardware.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/launch/moveit_server.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/ament_index/resource_index/package_run_dependencies/kuka_kr_moveit_config
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/ament_index/resource_index/parent_prefix_path/kuka_kr_moveit_config
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/environment/ament_prefix_path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/environment/ament_prefix_path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/environment/path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/environment/path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/local_setup.bash
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/local_setup.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/local_setup.zsh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/local_setup.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/package.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/ament_index/resource_index/packages/kuka_kr_moveit_config
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/cmake/kuka_kr_moveit_configConfig.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/cmake/kuka_kr_moveit_configConfig-version.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_kr_moveit_config/share/kuka_kr_moveit_config/package.xml

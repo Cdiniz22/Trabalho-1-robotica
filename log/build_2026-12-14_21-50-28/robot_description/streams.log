@@ -1,0 +1,43 @@
+[0.011s] Invoking command in '/home/diniz/t1_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/robot_description -- -j16 -l16
+[0.049s] Invoked command in '/home/diniz/t1_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/robot_description -- -j16 -l16
+[0.058s] Invoking command in '/home/diniz/t1_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/robot_description
+[0.065s] -- Install configuration: ""
+[0.066s] -- Execute custom install script
+[0.066s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/base_link.stl
+[0.066s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/link_1.stl
+[0.066s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/link_2.stl
+[0.066s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/link_3.stl
+[0.066s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/link_4.stl
+[0.066s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/link_5.stl
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/collision/link_6.stl
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/base_link.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/link_1.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/link_2.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/link_3.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/link_4.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/link_5.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/meshes/kr30_r2100/visual/link_6.dae
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/launch/urdf.launch.py
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/launch/urdf_display.launch.py
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/resources/robot.rviz
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/urdf/cell.urdf.xacro
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/urdf/dkp400_macro.xacro
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/urdf/kr30_r2100.urdf.xacro
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/urdf/kr30_r2100_macro.xacro
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/urdf/scara.urdf
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/environment/path.sh
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/environment/path.dsv
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/local_setup.bash
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/local_setup.sh
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/local_setup.zsh
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/local_setup.dsv
+[0.070s] -- Symlinking: /home/diniz/t1_ws/install/robot_description/share/robot_description/package.dsv
+[0.079s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[0.079s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[0.079s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[0.079s] -- Up-to-date symlink: /home/diniz/t1_ws/install/robot_description/share/robot_description/package.xml
+[0.080s] Invoked command in '/home/diniz/t1_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/robot_description

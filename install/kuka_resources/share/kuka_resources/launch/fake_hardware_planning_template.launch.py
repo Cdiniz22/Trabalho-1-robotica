@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_resources/launch/fake_hardware_planning_template.launch.py

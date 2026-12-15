@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/build/kuka_kr_moveit_config/ament_cmake_core/kuka_kr_moveit_configConfig.cmake

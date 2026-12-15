@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro" name="t1_cell">
+  <xacro:include filename="$(find robot_description)/urdf/kr30_r2100_macro.xacro"/>
+  <xacro:include filename="$(find robot_description)/urdf/dkp400_macro.xacro"/>
+
+  <!-- Fab = base_link do KR30 (raiz da árvore) -->
+  <xacro:kuka_kr30_r2100_robot prefix="" package_name="robot_description"/>
+
+  <!-- Ftb em relação a Fab: Tat -->
+  <xacro:kuka_dkp400 prefix="" parent="base_link">
+    <origin xyz="0.90 0 -0.48" rpy="0 0 ${pi}"/>
+  </xacro:kuka_dkp400>
+
+  <!-- Fde em relação a Ft,link2: Tt2,de -->
+  <link name="deposition_frame"/>
+  <joint name="deposition_mount" type="fixed">
+    <parent link="dkp_link_2"/>
+    <child link="deposition_frame"/>
+    <origin xyz="0 0 0.1" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Tocha: PROVISÓRIA, reta, 0.30 m ao longo de z do tool0 -->
+  <link name="torch">
+    <visual>
+      <origin xyz="0 0 0.15"/>
+      <geometry><cylinder radius="0.02" length="0.30"/></geometry>
+    </visual>
+  </link>
+  <joint name="torch_mount" type="fixed">
+    <parent link="tool0"/>
+    <child link="torch"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="torch_tcp"/>
+  <joint name="torch_tcp_joint" type="fixed">
+    <parent link="torch"/>
+    <child link="torch_tcp"/>
+    <origin xyz="0 0 0.30" rpy="0 0 0"/>
+  </joint>
+</robot>

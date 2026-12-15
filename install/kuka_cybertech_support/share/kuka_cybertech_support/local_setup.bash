@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/build/kuka_cybertech_support/ament_cmake_environment_hooks/local_setup.bash

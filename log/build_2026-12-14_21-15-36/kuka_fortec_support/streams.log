@@ -1,0 +1,24 @@
+[0.053s] Invoking command in '/home/diniz/t1_ws/build/kuka_fortec_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_fortec_support -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_fortec_support
+[0.113s] -- The C compiler identification is GNU 13.3.0
+[0.180s] -- The CXX compiler identification is GNU 13.3.0
+[0.198s] -- Detecting C compiler ABI info
+[0.295s] -- Detecting C compiler ABI info - done
+[0.306s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.306s] -- Detecting C compile features
+[0.307s] -- Detecting C compile features - done
+[0.317s] -- Detecting CXX compiler ABI info
+[0.414s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.428s] -- Detecting CXX compile features - done
+[0.432s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.591s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.709s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[0.747s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.758s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[0.761s] -- Found launch_testing_ament_cmake: 3.4.10 (/opt/ros/jazzy/share/launch_testing_ament_cmake/cmake)
+[0.763s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.916s] -- Found PythonExtra: /usr/bin/python3  
+[1.021s] -- Configuring done (1.0s)
+[1.024s] -- Generating done (0.0s)
+[1.025s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_fortec_support

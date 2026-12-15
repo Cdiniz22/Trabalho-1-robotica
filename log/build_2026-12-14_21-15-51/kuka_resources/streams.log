@@ -1,0 +1,53 @@
+[0.020s] Invoking command in '/home/diniz/t1_ws/build/kuka_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_resources -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_resources
+[0.032s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.198s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.205s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[0.223s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.299s] -- Configuring done (0.3s)
+[0.302s] -- Generating done (0.0s)
+[0.304s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_resources
+[0.308s] Invoked command in '/home/diniz/t1_ws/build/kuka_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_resources -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_resources
+[0.309s] Invoking command in '/home/diniz/t1_ws/build/kuka_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_resources -- -j16 -l16
+[0.345s] Invoked command in '/home/diniz/t1_ws/build/kuka_resources' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_resources -- -j16 -l16
+[0.345s] Invoking command in '/home/diniz/t1_ws/build/kuka_resources': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_resources
+[0.352s] -- Install configuration: ""
+[0.352s] -- Execute custom install script
+[0.352s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/srdf/dual_arm_template.srdf.xacro
+[0.360s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/srdf/robot_arm_group_macro.xacro
+[0.367s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/srdf/robot_arm_macro.xacro
+[0.375s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/srdf/robot_with_external_axis_template.srdf.xacro
+[0.383s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/urdf/common_colours.xacro
+[0.390s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/urdf/common_constants.xacro
+[0.398s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/urdf/common_materials.xacro
+[0.406s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/urdf/dual_arm_template.urdf.xacro
+[0.413s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/urdf/robot_with_external_axis_template.urdf.xacro
+[0.421s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/fake_hardware_config_6_axis.yaml
+[0.430s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/fake_hardware_config_6_axis_kl.yaml
+[0.437s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/fake_hardware_config_7_axis.yaml
+[0.444s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/moveit_controllers_6_axis_kl.yaml
+[0.451s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/planning_6_axis.rviz
+[0.458s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/planning_6_axis_kl.rviz
+[0.466s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/planning_7_axis.rviz
+[0.473s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/view_6_axis_kl_urdf.rviz
+[0.481s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/view_6_axis_planning_scene.rviz
+[0.489s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/view_6_axis_urdf.rviz
+[0.496s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/view_7_axis_planning_scene.rviz
+[0.503s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/view_7_axis_urdf.rviz
+[0.511s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/config/view_multi_6_axis_urdf.rviz
+[0.518s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/launch/fake_hardware_planning_template.launch.py
+[0.526s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/launch/moveit_server_template.launch.py
+[0.534s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/ament_index/resource_index/package_run_dependencies/kuka_resources
+[0.541s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/ament_index/resource_index/parent_prefix_path/kuka_resources
+[0.549s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/environment/ament_prefix_path.sh
+[0.556s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/environment/ament_prefix_path.dsv
+[0.563s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/environment/path.sh
+[0.570s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/environment/path.dsv
+[0.578s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/local_setup.bash
+[0.585s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/local_setup.sh
+[0.592s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/local_setup.zsh
+[0.600s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/local_setup.dsv
+[0.607s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/package.dsv
+[0.614s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/ament_index/resource_index/packages/kuka_resources
+[0.622s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/cmake/kuka_resourcesConfig.cmake
+[0.630s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/cmake/kuka_resourcesConfig-version.cmake
+[0.638s] -- Symlinking: /home/diniz/t1_ws/install/kuka_resources/share/kuka_resources/package.xml

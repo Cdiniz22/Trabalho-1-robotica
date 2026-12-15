@@ -1,0 +1,107 @@
+[0.059s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iisy_support -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_lbr_iisy_support
+[0.074s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.311s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.321s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[0.346s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.351s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[0.352s] -- Found launch_testing_ament_cmake: 3.4.10 (/opt/ros/jazzy/share/launch_testing_ament_cmake/cmake)
+[0.353s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.607s] -- Configuring done (0.5s)
+[0.610s] -- Generating done (0.0s)
+[0.614s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_lbr_iisy_support
+[0.619s] Invoked command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iisy_support -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_lbr_iisy_support
+[0.620s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_lbr_iisy_support -- -j16 -l16
+[0.664s] Invoked command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_lbr_iisy_support -- -j16 -l16
+[0.665s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_lbr_iisy_support
+[0.762s] -- Install configuration: ""
+[0.762s] -- Execute custom install script
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/launch/test_lbr_iisy11_r1300.launch.py
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/launch/test_lbr_iisy15_r930.launch.py
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/launch/test_lbr_iisy3_r760.launch.py
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/launch/test_lbr_iisy8_r930.launch.py
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/base_link.stl
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/link_1.stl
+[0.763s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/link_2.stl
+[0.764s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/link_3.stl
+[0.764s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/link_4.stl
+[0.764s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/link_5.stl
+[0.770s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/collision/link_6.stl
+[0.780s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/base_link.stl
+[0.789s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/link_1.stl
+[0.798s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/link_2.stl
+[0.805s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/link_3.stl
+[0.817s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/link_4.stl
+[0.827s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/link_5.stl
+[0.837s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy11_r1300/visual/link_6.stl
+[0.848s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/base_link.stl
+[0.857s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/link_1.stl
+[0.867s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/link_2.stl
+[0.878s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/link_3.stl
+[0.888s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/link_4.stl
+[0.898s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/link_5.stl
+[0.911s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/collision/link_6.stl
+[0.920s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/base_link.stl
+[0.929s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/link_1.stl
+[0.941s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/link_2.stl
+[0.950s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/link_3.stl
+[0.961s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/link_4.stl
+[0.970s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/link_5.stl
+[0.980s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy15_r930/visual/link_6.stl
+[0.990s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/base_link.stl
+[0.998s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/link_1.stl
+[1.008s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/link_2.stl
+[1.018s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/link_3.stl
+[1.027s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/link_4.stl
+[1.040s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/link_5.stl
+[1.050s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/collision/link_6.stl
+[1.055s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/base_link.stl
+[1.062s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/link_1.stl
+[1.071s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/link_2.stl
+[1.083s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/link_3.stl
+[1.093s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/link_4.stl
+[1.105s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/link_5.stl
+[1.114s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy3_r760/visual/link_6.stl
+[1.124s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/base_link.stl
+[1.134s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/link_1.stl
+[1.145s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/link_2.stl
+[1.156s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/link_3.stl
+[1.165s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/link_4.stl
+[1.176s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/link_5.stl
+[1.187s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/collision/link_6.stl
+[1.198s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/base_link.dae
+[1.206s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/link_1.dae
+[1.221s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/link_2.dae
+[1.225s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/link_3.dae
+[1.233s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/link_4.dae
+[1.241s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/link_5.dae
+[1.252s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/meshes/lbr_iisy8_r930/visual/link_6.dae
+[1.261s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy11_r1300.urdf.xacro
+[1.270s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy11_r1300_macro.xacro
+[1.279s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy15_r930.urdf.xacro
+[1.289s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy15_r930_macro.xacro
+[1.299s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy3_r760.urdf.xacro
+[1.309s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy3_r760_macro.xacro
+[1.319s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy8_r930.urdf.xacro
+[1.328s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy8_r930_macro.xacro
+[1.338s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/urdf/lbr_iisy_ros2_control_macro.xacro
+[1.346s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/config/lbr_iisy11_r1300_joint_limits.yaml
+[1.354s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/config/lbr_iisy15_r930_joint_limits.yaml
+[1.362s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/config/lbr_iisy3_r760_joint_limits.yaml
+[1.369s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/config/lbr_iisy8_r930_joint_limits.yaml
+[1.377s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/environment/kuka_lbr_iisy_support.dsv
+[1.387s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/ament_index/resource_index/package_run_dependencies/kuka_lbr_iisy_support
+[1.396s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/ament_index/resource_index/parent_prefix_path/kuka_lbr_iisy_support
+[1.404s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/environment/ament_prefix_path.sh
+[1.413s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/environment/ament_prefix_path.dsv
+[1.422s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/environment/path.sh
+[1.431s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/environment/path.dsv
+[1.440s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/local_setup.bash
+[1.450s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/local_setup.sh
+[1.457s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/local_setup.zsh
+[1.465s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/local_setup.dsv
+[1.474s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/package.dsv
+[1.483s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/ament_index/resource_index/packages/kuka_lbr_iisy_support
+[1.491s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/cmake/kuka_lbr_iisy_supportConfig.cmake
+[1.501s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/cmake/kuka_lbr_iisy_supportConfig-version.cmake
+[1.511s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iisy_support/share/kuka_lbr_iisy_support/package.xml
+[1.537s] Invoked command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_lbr_iisy_support

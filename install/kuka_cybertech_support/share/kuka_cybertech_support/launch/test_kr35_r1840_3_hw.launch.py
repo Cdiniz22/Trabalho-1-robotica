@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_cybertech_support/launch/test_kr35_r1840_3_hw.launch.py

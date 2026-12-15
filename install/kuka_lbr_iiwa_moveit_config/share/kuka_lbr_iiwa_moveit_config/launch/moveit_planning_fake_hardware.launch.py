@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iiwa_moveit_config/launch/moveit_planning_fake_hardware.launch.py

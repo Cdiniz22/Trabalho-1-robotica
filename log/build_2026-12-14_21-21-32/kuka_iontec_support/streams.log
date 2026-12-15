@@ -1,0 +1,125 @@
+[0.066s] Invoking command in '/home/diniz/t1_ws/build/kuka_iontec_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_iontec_support -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_iontec_support
+[0.084s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.282s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.289s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[0.309s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.314s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[0.315s] -- Found launch_testing_ament_cmake: 3.4.10 (/opt/ros/jazzy/share/launch_testing_ament_cmake/cmake)
+[0.315s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.556s] -- Configuring done (0.5s)
+[0.559s] -- Generating done (0.0s)
+[0.561s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_iontec_support
+[0.569s] Invoked command in '/home/diniz/t1_ws/build/kuka_iontec_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_iontec_support -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_iontec_support
+[0.569s] Invoking command in '/home/diniz/t1_ws/build/kuka_iontec_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_iontec_support -- -j16 -l16
+[0.606s] Invoked command in '/home/diniz/t1_ws/build/kuka_iontec_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_iontec_support -- -j16 -l16
+[0.609s] Invoking command in '/home/diniz/t1_ws/build/kuka_iontec_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_iontec_support
+[0.630s] -- Install configuration: ""
+[0.630s] -- Execute custom install script
+[0.630s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/config/kr20_r3100_joint_limits.yaml
+[0.630s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/config/kr30_r2100_joint_limits.yaml
+[0.630s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/config/kr50_r2100_joint_limits.yaml
+[0.630s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/config/kr50_r2500_joint_limits.yaml
+[0.630s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/config/kr70_r2100_joint_limits.yaml
+[0.631s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/launch/test_kr20_r3100.launch.py
+[0.631s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/launch/test_kr30_r2100.launch.py
+[0.631s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/launch/test_kr50_r2100.launch.py
+[0.631s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/launch/test_kr50_r2500.launch.py
+[0.631s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/launch/test_kr70_r2100.launch.py
+[0.632s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/base_link.stl
+[0.632s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/link_1.stl
+[0.632s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/link_2.stl
+[0.633s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/link_3.stl
+[0.633s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/link_4.stl
+[0.633s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/link_5.stl
+[0.633s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/collision/link_6.stl
+[0.633s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/base_link.dae
+[0.633s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/link_1.dae
+[0.634s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/link_2.dae
+[0.634s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/link_3.dae
+[0.634s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/link_4.dae
+[0.634s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/link_5.dae
+[0.634s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr20_r3100/visual/link_6.dae
+[0.634s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/base_link.stl
+[0.635s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/link_1.stl
+[0.635s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/link_2.stl
+[0.635s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/link_3.stl
+[0.636s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/link_4.stl
+[0.636s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/link_5.stl
+[0.636s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/collision/link_6.stl
+[0.636s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/base_link.dae
+[0.636s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/link_1.dae
+[0.637s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/link_2.dae
+[0.637s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/link_3.dae
+[0.637s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/link_4.dae
+[0.637s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/link_5.dae
+[0.637s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr30_r2100/visual/link_6.dae
+[0.637s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/base_link.stl
+[0.638s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/link_1.stl
+[0.638s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/link_2.stl
+[0.638s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/link_3.stl
+[0.638s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/link_4.stl
+[0.639s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/link_5.stl
+[0.639s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/collision/link_6.stl
+[0.639s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/base_link.dae
+[0.639s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/link_1.dae
+[0.640s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/link_2.dae
+[0.640s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/link_3.dae
+[0.641s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/link_4.dae
+[0.642s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/link_5.dae
+[0.642s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2100/visual/link_6.dae
+[0.643s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/base_link.stl
+[0.643s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/link_1.stl
+[0.643s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/link_2.stl
+[0.643s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/link_3.stl
+[0.643s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/link_4.stl
+[0.643s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/link_5.stl
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/collision/link_6.stl
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/base_link.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/link_1.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/link_2.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/link_3.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/link_4.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/link_5.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr50_r2500/visual/link_6.dae
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/base_link.stl
+[0.644s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/link_1.stl
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/link_2.stl
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/link_3.stl
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/link_4.stl
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/link_5.stl
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/collision/link_6.stl
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/base_link.dae
+[0.645s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/link_1.dae
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/link_2.dae
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/link_3.dae
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/link_4.dae
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/link_5.dae
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/meshes/kr70_r2100/visual/link_6.dae
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr20_r3100.urdf.xacro
+[0.646s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr20_r3100_macro.xacro
+[0.647s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr30_r2100.urdf.xacro
+[0.647s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr30_r2100_macro.xacro
+[0.647s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr50_r2100.urdf.xacro
+[0.647s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr50_r2100_macro.xacro
+[0.647s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr50_r2500.urdf.xacro
+[0.647s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr50_r2500_macro.xacro
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr70_r2100.urdf.xacro
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr70_r2100_macro.xacro
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/urdf/kr_iontec_ros2_control_macro.xacro
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/environment/kuka_iontec_support.dsv
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/ament_index/resource_index/package_run_dependencies/kuka_iontec_support
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/ament_index/resource_index/parent_prefix_path/kuka_iontec_support
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/environment/ament_prefix_path.sh
+[0.648s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/environment/ament_prefix_path.dsv
+[0.649s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/environment/path.sh
+[0.649s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/environment/path.dsv
+[0.649s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/local_setup.bash
+[0.649s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/local_setup.sh
+[0.649s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/local_setup.zsh
+[0.649s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/local_setup.dsv
+[0.649s] -- Symlinking: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/package.dsv
+[0.663s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/ament_index/resource_index/packages/kuka_iontec_support
+[0.663s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/cmake/kuka_iontec_supportConfig.cmake
+[0.663s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/cmake/kuka_iontec_supportConfig-version.cmake
+[0.663s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_iontec_support/share/kuka_iontec_support/package.xml
+[0.680s] Invoked command in '/home/diniz/t1_ws/build/kuka_iontec_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_iontec_support

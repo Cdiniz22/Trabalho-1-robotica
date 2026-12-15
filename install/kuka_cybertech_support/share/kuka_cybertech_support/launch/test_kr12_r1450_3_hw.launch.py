@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_cybertech_support/launch/test_kr12_r1450_3_hw.launch.py

@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+  <!-- DKP-400: mesa 2R (E1 = inclinação, E2 = giro do prato)
+       h_tilt : altura do eixo de inclinação acima de Ftb      [CONFERIR NA FOLHA]
+       d_face : do eixo de inclinação até a face do prato (z)  [CONFERIR NA FOLHA]
+       Com juntas em zero: prato a h_tilt + d_face acima de Ftb (default 0.857 m)
+
+       A geometria é apenas ilustrativa (primitivas), não é o desenho do fabricante. -->
+
+  <material name="dkp_orange"><color rgba="1.0 0.45 0.0 1"/></material>
+  <material name="dkp_gray"><color rgba="0.30 0.31 0.33 1"/></material>
+  <material name="dkp_black"><color rgba="0.08 0.08 0.09 1"/></material>
+  <material name="dkp_steel"><color rgba="0.72 0.74 0.77 1"/></material>
+
+  <!-- Caixa e cilindro visuais, para encurtar a descrição abaixo -->
+  <xacro:macro name="dkp_box" params="xyz size color rpy:='0 0 0'">
+    <visual>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+      <geometry><box size="${size}"/></geometry>
+      <material name="${color}"/>
+    </visual>
+  </xacro:macro>
+
+  <xacro:macro name="dkp_cyl" params="xyz radius length color rpy:='0 0 0'">
+    <visual>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+      <geometry><cylinder radius="${radius}" length="${length}"/></geometry>
+      <material name="${color}"/>
+    </visual>
+  </xacro:macro>
+
+  <!-- O RViz pinta todos os visuais de um link com a cor do primeiro,
+       por isso cada cor extra vai num link próprio, fixo ao corpo -->
+  <xacro:macro name="dkp_layer" params="name parent **visuals">
+    <link name="${name}">
+      <xacro:insert_block name="visuals"/>
+    </link>
+    <joint name="${name}_fixed" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${name}"/>
+    </joint>
+  </xacro:macro>
+
+  <xacro:macro name="kuka_dkp400" params="prefix parent *origin
+               h_tilt:=0.750 d_face:=0.107 r_face:=0.25">
+
+    <!-- Topo da viga: fica abaixo do prato mesmo com E1 em ±90° -->
+    <xacro:property name="h_beam" value="${h_tilt - r_face - 0.03}"/>
+
+    <!-- Ftb: sistema de coordenadas da mesa -->
+    <link name="${prefix}dkp_base">
+      <!-- pedestal e viga superior -->
+      <xacro:dkp_box xyz="0 0 ${(h_beam-0.04)/2}" size="0.56 0.40 ${h_beam-0.12}" color="dkp_orange"/>
+      <xacro:dkp_box xyz="0 0 ${h_beam-0.04}" size="0.82 0.36 0.08" color="dkp_orange"/>
+      <!-- montantes e mancais do eixo E1 -->
+      <xacro:dkp_box xyz=" 0.36 0 ${(h_beam+h_tilt)/2}" size="0.10 0.24 ${h_tilt-h_beam}" color="dkp_orange"/>
+      <xacro:dkp_box xyz="-0.36 0 ${(h_beam+h_tilt)/2}" size="0.10 0.24 ${h_tilt-h_beam}" color="dkp_orange"/>
+      <xacro:dkp_cyl xyz=" 0.36 0 ${h_tilt}" rpy="0 ${pi/2} 0" radius="0.12" length="0.10" color="dkp_orange"/>
+      <xacro:dkp_cyl xyz="-0.36 0 ${h_tilt}" rpy="0 ${pi/2} 0" radius="0.12" length="0.10" color="dkp_orange"/>
+    </link>
+    <xacro:dkp_layer name="${prefix}dkp_base_black" parent="${prefix}dkp_base">
+      <visuals>
+        <!-- chapa de piso e parafusos -->
+        <xacro:dkp_box xyz="0 0 0.02" size="0.92 0.66 0.04" color="dkp_black"/>
+        <!-- acionamento de E1 (+x) e tampa do mancal (-x) -->
+        <xacro:dkp_cyl xyz=" 0.45 0 ${h_tilt}" rpy="0 ${pi/2} 0" radius="0.085" length="0.08" color="dkp_black"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <xacro:dkp_layer name="${prefix}dkp_base_steel" parent="${prefix}dkp_base">
+      <visuals>
+        <xacro:dkp_cyl xyz=" 0.41  0.28 0.047" radius="0.022" length="0.014" color="dkp_steel"/>
+        <xacro:dkp_cyl xyz="-0.41  0.28 0.047" radius="0.022" length="0.014" color="dkp_steel"/>
+        <xacro:dkp_cyl xyz=" 0.41 -0.28 0.047" radius="0.022" length="0.014" color="dkp_steel"/>
+        <xacro:dkp_cyl xyz="-0.41 -0.28 0.047" radius="0.022" length="0.014" color="dkp_steel"/>
+        <xacro:dkp_cyl xyz=" 0.50 0 ${h_tilt}" rpy="0 ${pi/2} 0" radius="0.050" length="0.02" color="dkp_steel"/>
+        <xacro:dkp_cyl xyz="-0.42 0 ${h_tilt}" rpy="0 ${pi/2} 0" radius="0.070" length="0.02" color="dkp_steel"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <xacro:dkp_layer name="${prefix}dkp_base_gray" parent="${prefix}dkp_base">
+      <visuals>
+        <!-- tampas de inspeção -->
+        <xacro:dkp_box xyz="0  0.202 ${(h_beam-0.04)/2}" size="0.36 0.008 ${h_beam-0.22}" color="dkp_gray"/>
+        <xacro:dkp_box xyz="0 -0.202 ${(h_beam-0.04)/2}" size="0.36 0.008 ${h_beam-0.22}" color="dkp_gray"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <joint name="${prefix}dkp_base_mount" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}dkp_base"/>
+      <xacro:insert_block name="origin"/>
+    </joint>
+
+    <!-- E1: inclinação em torno de x de Ftb -->
+    <link name="${prefix}dkp_link_1">
+      <!-- berço -->
+      <xacro:dkp_box xyz="0 0 -0.0115" size="0.50 0.30 0.117" color="dkp_gray"/>
+    </link>
+    <xacro:dkp_layer name="${prefix}dkp_link_1_steel" parent="${prefix}dkp_link_1">
+      <visuals>
+        <!-- munhões -->
+        <xacro:dkp_cyl xyz=" 0.28 0 0" rpy="0 ${pi/2} 0" radius="0.07" length="0.07" color="dkp_steel"/>
+        <xacro:dkp_cyl xyz="-0.28 0 0" rpy="0 ${pi/2} 0" radius="0.07" length="0.07" color="dkp_steel"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <xacro:dkp_layer name="${prefix}dkp_link_1_black" parent="${prefix}dkp_link_1">
+      <visuals>
+        <!-- colar e acionamento de E2 -->
+        <xacro:dkp_cyl xyz="0 0 0.057" radius="${0.60*r_face}" length="0.02" color="dkp_black"/>
+        <xacro:dkp_cyl xyz="0 0 -0.11" radius="0.09" length="0.08" color="dkp_black"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <joint name="${prefix}dkp_joint_1" type="revolute">
+      <parent link="${prefix}dkp_base"/>
+      <child link="${prefix}dkp_link_1"/>
+      <origin xyz="0 0 ${h_tilt}" rpy="0 0 0"/>
+      <axis xyz="1 0 0"/>
+      <limit lower="${-pi/2}" upper="${pi/2}" effort="1000" velocity="1.0"/>
+    </joint>
+
+    <!-- E2: giro do prato. Frame do link_2 = face do prato (Ft,link2) -->
+    <link name="${prefix}dkp_link_2">
+      <xacro:dkp_cyl xyz="0 0 -0.02" radius="${r_face}" length="0.04" color="dkp_steel"/>
+    </link>
+    <xacro:dkp_layer name="${prefix}dkp_link_2_black" parent="${prefix}dkp_link_2">
+      <visuals>
+        <!-- rasgos em T -->
+        <xacro:dkp_box xyz="0 0 0.0005" size="${1.90*r_face} 0.014 0.001" color="dkp_black"/>
+        <xacro:dkp_box xyz="0 0 0.0005" size="${1.90*r_face} 0.014 0.001" rpy="0 0 ${pi/4}" color="dkp_black"/>
+        <xacro:dkp_box xyz="0 0 0.0005" size="${1.90*r_face} 0.014 0.001" rpy="0 0 ${pi/2}" color="dkp_black"/>
+        <xacro:dkp_box xyz="0 0 0.0005" size="${1.90*r_face} 0.014 0.001" rpy="0 0 ${3*pi/4}" color="dkp_black"/>
+        <xacro:dkp_cyl xyz="0 0 0.0015" radius="0.018" length="0.003" color="dkp_black"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <xacro:dkp_layer name="${prefix}dkp_link_2_gray" parent="${prefix}dkp_link_2">
+      <visuals>
+        <!-- cubo central -->
+        <xacro:dkp_cyl xyz="0 0 0.001" radius="0.045" length="0.002" color="dkp_gray"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <xacro:dkp_layer name="${prefix}dkp_link_2_orange" parent="${prefix}dkp_link_2">
+      <visuals>
+        <!-- marca de referência em +x, para enxergar o giro -->
+        <xacro:dkp_box xyz="${r_face-0.022} 0 0.0015" size="0.03 0.03 0.003" color="dkp_orange"/>
+      </visuals>
+    </xacro:dkp_layer>
+    <joint name="${prefix}dkp_joint_2" type="revolute">
+      <parent link="${prefix}dkp_link_1"/>
+      <child link="${prefix}dkp_link_2"/>
+      <origin xyz="0 0 ${d_face}" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="${-185*pi/180}" upper="${185*pi/180}" effort="1000" velocity="1.0"/>
+    </joint>
+  </xacro:macro>
+</robot>

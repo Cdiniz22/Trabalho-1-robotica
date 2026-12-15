@@ -1,0 +1,71 @@
+[0.042s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iico_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iico_support -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_lbr_iico_support
+[0.580s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.580s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.580s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[0.581s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.581s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[0.581s] -- Found launch_testing_ament_cmake: 3.4.10 (/opt/ros/jazzy/share/launch_testing_ament_cmake/cmake)
+[0.581s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[0.590s] -- Configuring done (0.5s)
+[0.597s] -- Generating done (0.0s)
+[0.599s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_lbr_iico_support
+[0.605s] Invoked command in '/home/diniz/t1_ws/build/kuka_lbr_iico_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iico_support -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_lbr_iico_support
+[0.606s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iico_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_lbr_iico_support -- -j16 -l16
+[0.645s] Invoked command in '/home/diniz/t1_ws/build/kuka_lbr_iico_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_lbr_iico_support -- -j16 -l16
+[0.646s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iico_support': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_lbr_iico_support
+[1.009s] -- Install configuration: ""
+[1.010s] -- Execute custom install script
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/launch/test_lbr_iico12_r1260.launch.py
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/launch/test_lbr_iico7_r900.launch.py
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/base_link.stl
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_1.stl
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_2.stl
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_3.stl
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_4.stl
+[1.010s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_5.stl
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_6.stl
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/base_link.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_1.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_2.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_3.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_4.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_5.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_6.dae
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/base_link.stl
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_1.stl
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_2.stl
+[1.011s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_3.stl
+[1.012s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_4.stl
+[1.012s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_5.stl
+[1.012s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_6.stl
+[1.012s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/base_link.dae
+[1.012s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_1.dae
+[1.012s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_2.dae
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_3.dae
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_4.dae
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_5.dae
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_6.dae
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico12_r1260.urdf.xacro
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico12_r1260_macro.xacro
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico7_r900.urdf.xacro
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico7_r900_macro.xacro
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico_ros2_control_macro.xacro
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/config/lbr_iico12_r1260_joint_limits.yaml
+[1.013s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/config/lbr_iico7_r900_joint_limits.yaml
+[1.024s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/kuka_lbr_iico_support.dsv
+[1.028s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/ament_index/resource_index/package_run_dependencies/kuka_lbr_iico_support
+[1.038s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/ament_index/resource_index/parent_prefix_path/kuka_lbr_iico_support
+[1.047s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/ament_prefix_path.sh
+[1.059s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/ament_prefix_path.dsv
+[1.068s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/path.sh
+[1.079s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/path.dsv
+[1.089s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.bash
+[1.101s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.sh
+[1.110s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.zsh
+[1.123s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.dsv
+[1.133s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/package.dsv
+[1.144s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/ament_index/resource_index/packages/kuka_lbr_iico_support
+[1.154s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/cmake/kuka_lbr_iico_supportConfig.cmake
+[1.165s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/cmake/kuka_lbr_iico_supportConfig-version.cmake
+[1.176s] -- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/package.xml
+[1.190s] Invoked command in '/home/diniz/t1_ws/build/kuka_lbr_iico_support' returned '0': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_lbr_iico_support

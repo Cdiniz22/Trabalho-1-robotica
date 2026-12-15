@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_gazebo/launch/gazebo_startup.launch.py

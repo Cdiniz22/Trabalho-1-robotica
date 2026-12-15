@@ -1,0 +1,30 @@
+[0.014s] Invoking command in '/home/diniz/t1_ws/build/kuka_mock_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_mock_hardware_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_mock_hardware_interface
+[0.024s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.189s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.195s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.218s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.225s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.235s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.246s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.301s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.302s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.360s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.428s] [31mCMake Error at CMakeLists.txt:21 (find_package):
+[0.429s]   By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this
+[0.429s]   project has asked CMake to find a package configuration file provided by
+[0.429s]   "hardware_interface", but CMake did not find one.
+[0.429s] 
+[0.429s]   Could not find a package configuration file provided by
+[0.429s]   "hardware_interface" with any of the following names:
+[0.429s] 
+[0.429s]     hardware_interfaceConfig.cmake
+[0.429s]     hardware_interface-config.cmake
+[0.429s] 
+[0.429s]   Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or
+[0.429s]   set "hardware_interface_DIR" to a directory containing one of the above
+[0.429s]   files.  If "hardware_interface" provides a separate development package or
+[0.429s]   SDK, be sure it has been installed.
+[0.429s] 
+[0.429s] [0m
+[0.430s] -- Configuring incomplete, errors occurred!
+[0.434s] Invoked command in '/home/diniz/t1_ws/build/kuka_mock_hardware_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_mock_hardware_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_mock_hardware_interface

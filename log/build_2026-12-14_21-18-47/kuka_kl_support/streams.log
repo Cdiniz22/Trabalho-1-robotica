@@ -1,0 +1,30 @@
+[0.018s] Invoking command in '/home/diniz/t1_ws/build/kuka_kl_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_kl_support -- -j16 -l16
+[0.058s] Invoked command in '/home/diniz/t1_ws/build/kuka_kl_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_kl_support -- -j16 -l16
+[0.058s] Invoking command in '/home/diniz/t1_ws/build/kuka_kl_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_kl_support
+[0.066s] -- Install configuration: ""
+[0.066s] -- Execute custom install script
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/config/kl100_2_joint_limits.yaml
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/meshes/kl100_2/collision/base_link.stl
+[0.067s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/meshes/kl100_2/collision/link_1.stl
+[0.068s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/meshes/kl100_2/visual/base_link.dae
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/meshes/kl100_2/visual/link_1.dae
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/srdf/kl_macro.xacro
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/urdf/kl100_2_macro.xacro
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/urdf/kl_ros2_control_macro.xacro
+[0.069s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/environment/kuka_kl_support.dsv
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/ament_index/resource_index/package_run_dependencies/kuka_kl_support
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/ament_index/resource_index/parent_prefix_path/kuka_kl_support
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/environment/ament_prefix_path.sh
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/environment/ament_prefix_path.dsv
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/environment/path.sh
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/environment/path.dsv
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/local_setup.bash
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/local_setup.sh
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/local_setup.zsh
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/local_setup.dsv
+[0.070s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/package.dsv
+[0.071s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/ament_index/resource_index/packages/kuka_kl_support
+[0.071s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/cmake/kuka_kl_supportConfig.cmake
+[0.071s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/cmake/kuka_kl_supportConfig-version.cmake
+[0.071s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_kl_support/share/kuka_kl_support/package.xml
+[0.144s] Invoked command in '/home/diniz/t1_ws/build/kuka_kl_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_kl_support

@@ -1,0 +1,48 @@
+[0.021s] Invoking command in '/home/diniz/t1_ws/build/kuka_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_gazebo -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_gazebo
+[0.032s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.201s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.207s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.231s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.238s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.248s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.259s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.312s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.313s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.372s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.428s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.440s] -- GITHUB_ACTIONS in CMake: 
+[0.535s] -- Configuring done (0.5s)
+[0.544s] -- Generating done (0.0s)
+[0.547s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_gazebo
+[0.555s] Invoked command in '/home/diniz/t1_ws/build/kuka_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_gazebo -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_gazebo
+[0.555s] Invoking command in '/home/diniz/t1_ws/build/kuka_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_gazebo -- -j16 -l16
+[0.980s] [100%] Built target test_keep_alive
+[0.982s] Invoked command in '/home/diniz/t1_ws/build/kuka_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/kuka_gazebo -- -j16 -l16
+[0.983s] Invoking command in '/home/diniz/t1_ws/build/kuka_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_gazebo
+[0.999s] -- Install configuration: ""
+[0.999s] -- Execute custom install script
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/gazebo/kuka_gazebo.xacro
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/launch/gazebo_startup.launch.py
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/world/box.sdf
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/world/empty_world.sdf
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/config/bridge_config.yaml
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/gazebo_support_test.py
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/run_gazebo_tests.py
+[0.999s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/test_gazebo_robot_support.py
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/test_keep_alive
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/ament_index/resource_index/package_run_dependencies/kuka_gazebo
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/ament_index/resource_index/parent_prefix_path/kuka_gazebo
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/ament_prefix_path.sh
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/ament_prefix_path.dsv
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/path.sh
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/path.dsv
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.bash
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.sh
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.zsh
+[1.000s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.dsv
+[1.000s] -- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/package.dsv
+[1.008s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/ament_index/resource_index/packages/kuka_gazebo
+[1.008s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/cmake/kuka_gazeboConfig.cmake
+[1.009s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/cmake/kuka_gazeboConfig-version.cmake
+[1.009s] -- Up-to-date symlink: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/package.xml
+[1.010s] Invoked command in '/home/diniz/t1_ws/build/kuka_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/kuka_gazebo

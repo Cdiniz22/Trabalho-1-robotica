@@ -1,0 +1,1 @@
+/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_iontec_support/launch/test_kr70_r2100.launch.py

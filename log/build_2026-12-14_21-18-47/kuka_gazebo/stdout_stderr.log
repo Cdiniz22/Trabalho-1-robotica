@@ -1,0 +1,29 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/test_keep_alive.dir/test/gazebo_test_keep_alive.cpp.o[0m
+[100%] [32m[1mLinking CXX executable test_keep_alive[0m
+[100%] Built target test_keep_alive
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/gazebo/kuka_gazebo.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/launch/gazebo_startup.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/world/box.sdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/world/empty_world.sdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/config/bridge_config.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/gazebo_support_test.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/run_gazebo_tests.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/test_gazebo_robot_support.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/lib/kuka_gazebo/test_keep_alive
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/ament_index/resource_index/package_run_dependencies/kuka_gazebo
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/ament_index/resource_index/parent_prefix_path/kuka_gazebo
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/ament_prefix_path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/ament_prefix_path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/environment/path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.bash
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.zsh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/local_setup.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/package.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/ament_index/resource_index/packages/kuka_gazebo
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/cmake/kuka_gazeboConfig.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/cmake/kuka_gazeboConfig-version.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_gazebo/share/kuka_gazebo/package.xml

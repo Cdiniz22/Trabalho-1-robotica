@@ -1,0 +1,65 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+-- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+-- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+-- Found launch_testing_ament_cmake: 3.4.10 (/opt/ros/jazzy/share/launch_testing_ament_cmake/cmake)
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/diniz/t1_ws/build/kuka_lbr_iico_support
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/launch/test_lbr_iico12_r1260.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/launch/test_lbr_iico7_r900.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/base_link.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_1.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_2.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_3.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_4.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_5.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/collision/link_6.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/base_link.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_1.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_2.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_3.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_4.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_5.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico12_r1260/visual/link_6.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/base_link.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_1.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_2.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_3.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_4.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_5.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/collision/link_6.stl
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/base_link.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_1.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_2.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_3.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_4.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_5.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/meshes/lbr_iico7_r900/visual/link_6.dae
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico12_r1260.urdf.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico12_r1260_macro.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico7_r900.urdf.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico7_r900_macro.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/urdf/lbr_iico_ros2_control_macro.xacro
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/config/lbr_iico12_r1260_joint_limits.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/config/lbr_iico7_r900_joint_limits.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/kuka_lbr_iico_support.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/ament_index/resource_index/package_run_dependencies/kuka_lbr_iico_support
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/ament_index/resource_index/parent_prefix_path/kuka_lbr_iico_support
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/ament_prefix_path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/ament_prefix_path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/environment/path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.bash
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.zsh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/local_setup.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/package.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/ament_index/resource_index/packages/kuka_lbr_iico_support
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/cmake/kuka_lbr_iico_supportConfig.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/cmake/kuka_lbr_iico_supportConfig-version.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iico_support/share/kuka_lbr_iico_support/package.xml

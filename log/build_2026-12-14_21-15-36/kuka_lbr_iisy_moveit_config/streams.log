@@ -1,0 +1,25 @@
+[0.047s] Invoking command in '/home/diniz/t1_ws/build/kuka_lbr_iisy_moveit_config': CMAKE_PREFIX_PATH=/home/diniz/t1_ws/install/kuka_resources:/home/diniz/t1_ws/install/robot_description:/home/diniz/t1_ws/install/kuka_iontec_support:/home/diniz/xr4000_ws/install/xr4000_controller:/home/diniz/xr4000_ws/install/rosi_controller:/home/diniz/xr4000_ws/install/rosi_msgs:/home/diniz/xr4000_ws/install/epos_msgs:/home/diniz/xr4000_ws/install/epos:/home/diniz/xr4000_ws/install/controller:/home/diniz/xr4000_ws/install/controller_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_lbr_iisy_moveit_config -DCMAKE_INSTALL_PREFIX=/home/diniz/t1_ws/install/kuka_lbr_iisy_moveit_config
+[0.106s] -- The C compiler identification is GNU 13.3.0
+[0.166s] -- The CXX compiler identification is GNU 13.3.0
+[0.187s] -- Detecting C compiler ABI info
+[0.278s] -- Detecting C compiler ABI info - done
+[0.290s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.290s] -- Detecting C compile features
+[0.291s] -- Detecting C compile features - done
+[0.300s] -- Detecting CXX compiler ABI info
+[0.398s] -- Detecting CXX compiler ABI info - done
+[0.411s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.412s] -- Detecting CXX compile features
+[0.412s] -- Detecting CXX compile features - done
+[0.415s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.573s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.685s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[0.738s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.754s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[0.754s] -- xacro: determining deps for: srdf/lbr_iisy3_r760_arm.srdf.xacro ...
+[0.887s] -- xacro: determining deps for: srdf/lbr_iisy11_r1300_arm.srdf.xacro ...
+[1.021s] -- xacro: determining deps for: srdf/lbr_iisy15_r930_arm.srdf.xacro ...
+[1.119s] -- xacro: determining deps for: srdf/lbr_iisy8_r930_arm.srdf.xacro ...
+[1.284s] -- Configuring done (1.2s)
+[1.289s] -- Generating done (0.0s)
+[1.291s] -- Build files have been written to: /home/diniz/t1_ws/build/kuka_lbr_iisy_moveit_config

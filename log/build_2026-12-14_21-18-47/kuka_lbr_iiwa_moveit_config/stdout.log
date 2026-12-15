@@ -1,0 +1,38 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+-- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+-- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+-- xacro: determining deps for: srdf/lbr_iiwa14_r820_arm.srdf.xacro ...
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/diniz/t1_ws/build/kuka_lbr_iiwa_moveit_config
+[100%] [34m[1mxacro: generating lbr_iiwa14_r820.srdf from srdf/lbr_iiwa14_r820_arm.srdf.xacro[0m
+[100%] Built target kuka_lbr_iiwa_moveit_config_iiwa14
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/urdf/lbr_iiwa14_r820.srdf
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/chomp_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/kinematics.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/moveit_controllers.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/ompl_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/pilz_cartesian_limits.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/pilz_industrial_motion_planner_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/config/stomp_planning.yaml
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/launch/moveit_planning_fake_hardware.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/launch/moveit_server.launch.py
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/ament_index/resource_index/package_run_dependencies/kuka_lbr_iiwa_moveit_config
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/ament_index/resource_index/parent_prefix_path/kuka_lbr_iiwa_moveit_config
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/environment/ament_prefix_path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/environment/ament_prefix_path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/environment/path.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/environment/path.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/local_setup.bash
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/local_setup.sh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/local_setup.zsh
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/local_setup.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/package.dsv
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/ament_index/resource_index/packages/kuka_lbr_iiwa_moveit_config
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/cmake/kuka_lbr_iiwa_moveit_configConfig.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/cmake/kuka_lbr_iiwa_moveit_configConfig-version.cmake
+-- Symlinking: /home/diniz/t1_ws/install/kuka_lbr_iiwa_moveit_config/share/kuka_lbr_iiwa_moveit_config/package.xml
