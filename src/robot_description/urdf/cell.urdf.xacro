@@ -3,12 +3,39 @@
   <xacro:include filename="$(find robot_description)/urdf/kr30_r2100_macro.xacro"/>
   <xacro:include filename="$(find robot_description)/urdf/dkp400_macro.xacro"/>
 
-  <!-- Fab = base_link do KR30 (raiz da árvore) -->
-  <xacro:kuka_kr30_r2100_robot prefix="" package_name="robot_description"/>
+  <!-- base_link = chão, comum ao pedestal do robô e à mesa (raiz da árvore) -->
+  <xacro:property name="h_pedestal" value="0.48"/>
+  <link name="base_link"/>
 
-  <!-- Ftb em relação a Fab: Tat -->
+  <!-- Pedestal do robô: caixa apoiada no chão, alongada para trás (-x)
+       para cobrir os conectores da base do KR30 -->
+  <link name="robot_pedestal">
+    <visual>
+      <origin xyz="-0.20 0 ${h_pedestal/2}"/>
+      <geometry><box size="1.00 0.60 ${h_pedestal}"/></geometry>
+      <material name="pedestal_gray"><color rgba="0.45 0.46 0.48 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="-0.20 0 ${h_pedestal/2}"/>
+      <geometry><box size="1.00 0.60 ${h_pedestal}"/></geometry>
+    </collision>
+  </link>
+  <joint name="robot_pedestal_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="robot_pedestal"/>
+  </joint>
+
+  <!-- Fab = robot_base (base do KR30), no topo do pedestal -->
+  <xacro:kuka_kr30_r2100_robot prefix="" package_name="robot_description" base_name="robot_base"/>
+  <joint name="robot_base_mount" type="fixed">
+    <parent link="base_link"/>
+    <child link="robot_base"/>
+    <origin xyz="0 0 ${h_pedestal}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Ftb no chão. Em relação a Fab (Tat): xyz = 0.90 0 -h_pedestal, yaw = pi -->
   <xacro:kuka_dkp400 prefix="" parent="base_link">
-    <origin xyz="0.90 0 -0.48" rpy="0 0 ${pi}"/>
+    <origin xyz="0.90 0 0" rpy="0 0 ${pi}"/>
   </xacro:kuka_dkp400>
 
   <!-- Fde em relação a Ft,link2: Tt2,de -->
