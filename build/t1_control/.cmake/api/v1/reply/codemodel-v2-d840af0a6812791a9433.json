@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-a28fc2e5abaf0aa08499.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "t1_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-controller-208d3ab79c4b8dd68b09.json",
+					"name" : "controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fwdkin_kdl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fwdkin_kdl-d1ae437ce6a54972fefb.json",
+					"name" : "fwdkin_kdl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "t1_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-t1_control_uninstall-efb501f9a30e075b2ff5.json",
+					"name" : "t1_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tf2_kdl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tf2_kdl-a8ea7abdedbd942cda58.json",
+					"name" : "tf2_kdl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_publisher-0f759ce998b4a618233f.json",
+					"name" : "trajectory_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7f88fced090b66d32716.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/diniz/t1_ws/build/t1_control",
+		"source" : "/home/diniz/t1_ws/src/t1_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
