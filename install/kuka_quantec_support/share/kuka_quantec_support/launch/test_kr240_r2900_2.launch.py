@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_quantec_support/launch/test_kr240_r2900_2.launch.py

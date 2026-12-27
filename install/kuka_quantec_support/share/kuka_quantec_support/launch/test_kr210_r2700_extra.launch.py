@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_quantec_support/launch/test_kr210_r2700_extra.launch.py

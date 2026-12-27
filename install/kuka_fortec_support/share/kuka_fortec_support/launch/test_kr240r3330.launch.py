@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_fortec_support/launch/test_kr240r3330.launch.py

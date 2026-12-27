@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/src/robot_description/launch/urdf_display.launch.py

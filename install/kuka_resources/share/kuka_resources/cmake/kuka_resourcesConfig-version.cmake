@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/build/kuka_resources/ament_cmake_core/kuka_resourcesConfig-version.cmake

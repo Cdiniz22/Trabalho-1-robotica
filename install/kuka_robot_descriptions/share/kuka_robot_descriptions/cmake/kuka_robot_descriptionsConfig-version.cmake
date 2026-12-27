@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/build/kuka_robot_descriptions/ament_cmake_core/kuka_robot_descriptionsConfig-version.cmake

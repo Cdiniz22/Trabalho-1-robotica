@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/src/kuka_robot_descriptions/kuka_gazebo/test/test_gazebo_robot_support.py

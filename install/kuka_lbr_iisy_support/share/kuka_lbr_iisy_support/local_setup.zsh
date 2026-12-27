@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/build/kuka_lbr_iisy_support/ament_cmake_environment_hooks/local_setup.zsh

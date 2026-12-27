@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/diniz/t1_ws/build/kuka_mock_hardware_interface/libkuka_mock_hardware_interface.so" "TARGETS" "kuka_mock_hardware_interface" "DESTINATION" "lib/kuka_mock_hardware_interface")

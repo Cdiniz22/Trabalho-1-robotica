@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/build/kuka_mock_hardware_interface/ament_cmake_core/kuka_mock_hardware_interfaceConfig-version.cmake

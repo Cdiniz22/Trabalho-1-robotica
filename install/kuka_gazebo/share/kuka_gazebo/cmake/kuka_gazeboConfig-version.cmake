@@ -1,1 +1,0 @@
-/home/diniz/t1_ws/build/kuka_gazebo/ament_cmake_core/kuka_gazeboConfig-version.cmake
