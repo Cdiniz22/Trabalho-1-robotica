@@ -1,0 +1,57 @@
+[0.010s] Invoking command in '/home/diniz/t1_ws/build/t1_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/t1_control -- -j16 -l16
+[0.035s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.219s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.245s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.253s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.263s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.275s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.329s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.330s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.388s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.444s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.472s] -- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)
+[0.475s] -- Found tf2_ros: 0.36.20 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[0.571s] -- Found orocos_kdl_vendor: 0.5.1 (/opt/ros/jazzy/share/orocos_kdl_vendor/cmake)
+[0.572s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.573s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.574s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.595s] -- Found kdl_parser: 2.11.0 (/opt/ros/jazzy/share/kdl_parser/cmake)
+[0.604s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.680s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.680s] -- Configured cppcheck include dirs: 
+[0.680s] -- Configured cppcheck exclude dirs and/or files: 
+[0.681s] -- Added test 'lint_cmake' to check CMake code style
+[0.682s] -- Added test 'uncrustify' to check C / C++ code style
+[0.682s] -- Configured uncrustify additional arguments: 
+[0.682s] -- Added test 'xmllint' to check XML markup files
+[0.683s] -- Configuring done (0.7s)
+[0.701s] -- Generating done (0.0s)
+[0.706s] -- Build files have been written to: /home/diniz/t1_ws/build/t1_control
+[0.745s] [ 16%] [32mBuilding CXX object CMakeFiles/trajectory_publisher.dir/src/trajectory_publisher.cpp.o[0m
+[0.753s] [ 50%] Built target fwdkin_kdl
+[0.754s] [ 83%] Built target tf2_kdl
+[4.863s] [100%] [32m[1mLinking CXX executable trajectory_publisher[0m
+[5.017s] [100%] Built target trajectory_publisher
+[5.027s] Invoked command in '/home/diniz/t1_ws/build/t1_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/diniz/t1_ws/build/t1_control -- -j16 -l16
+[5.028s] Invoking command in '/home/diniz/t1_ws/build/t1_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/t1_control
+[5.036s] -- Install configuration: ""
+[5.036s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/lib/t1_control/tf2_kdl
+[5.036s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/lib/t1_control/fwdkin_kdl
+[5.036s] -- Installing: /home/diniz/t1_ws/install/t1_control/lib/t1_control/trajectory_publisher
+[5.038s] -- Set non-toolchain portion of runtime path of "/home/diniz/t1_ws/install/t1_control/lib/t1_control/trajectory_publisher" to ""
+[5.038s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/ament_index/resource_index/package_run_dependencies/t1_control
+[5.038s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/ament_index/resource_index/parent_prefix_path/t1_control
+[5.038s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/environment/ament_prefix_path.sh
+[5.038s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/environment/ament_prefix_path.dsv
+[5.038s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/environment/path.sh
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/environment/path.dsv
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/local_setup.bash
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/local_setup.sh
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/local_setup.zsh
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/local_setup.dsv
+[5.039s] -- Installing: /home/diniz/t1_ws/install/t1_control/share/t1_control/package.dsv
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/ament_index/resource_index/packages/t1_control
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/cmake/t1_controlConfig.cmake
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/cmake/t1_controlConfig-version.cmake
+[5.039s] -- Up-to-date: /home/diniz/t1_ws/install/t1_control/share/t1_control/package.xml
+[5.040s] Invoked command in '/home/diniz/t1_ws/build/t1_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/diniz/t1_ws/build/t1_control

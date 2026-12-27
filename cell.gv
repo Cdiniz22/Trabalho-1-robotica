@@ -1,0 +1,80 @@
+digraph G {
+node [shape=box];
+"base_link" [label="base_link"];
+"dkp_base" [label="dkp_base"];
+"dkp_base_black" [label="dkp_base_black"];
+"dkp_base_gray" [label="dkp_base_gray"];
+"dkp_base_steel" [label="dkp_base_steel"];
+"dkp_link_1" [label="dkp_link_1"];
+"dkp_link_2" [label="dkp_link_2"];
+"deposition_frame" [label="deposition_frame"];
+"dkp_link_2_black" [label="dkp_link_2_black"];
+"dkp_link_2_gray" [label="dkp_link_2_gray"];
+"dkp_link_2_orange" [label="dkp_link_2_orange"];
+"dkp_link_1_black" [label="dkp_link_1_black"];
+"dkp_link_1_steel" [label="dkp_link_1_steel"];
+"robot_base" [label="robot_base"];
+"base" [label="base"];
+"link_1" [label="link_1"];
+"link_2" [label="link_2"];
+"link_3" [label="link_3"];
+"link_4" [label="link_4"];
+"link_5" [label="link_5"];
+"link_6" [label="link_6"];
+"flange" [label="flange"];
+"tool0" [label="tool0"];
+"torch" [label="torch"];
+"torch_tcp" [label="torch_tcp"];
+"robot_pedestal" [label="robot_pedestal"];
+node [shape=ellipse, color=blue, fontcolor=blue];
+"base_link" -> "dkp_base_mount" [label="xyz: 0.9 0 0 \nrpy: 0 -0 3.14159"]
+"dkp_base_mount" -> "dkp_base"
+"dkp_base" -> "dkp_base_black_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_base_black_fixed" -> "dkp_base_black"
+"dkp_base" -> "dkp_base_gray_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_base_gray_fixed" -> "dkp_base_gray"
+"dkp_base" -> "dkp_base_steel_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_base_steel_fixed" -> "dkp_base_steel"
+"dkp_base" -> "dkp_joint_1" [label="xyz: 0 0 0.75 \nrpy: 0 -0 0"]
+"dkp_joint_1" -> "dkp_link_1"
+"dkp_link_1" -> "dkp_joint_2" [label="xyz: 0 0 0.107 \nrpy: 0 -0 0"]
+"dkp_joint_2" -> "dkp_link_2"
+"dkp_link_2" -> "deposition_mount" [label="xyz: 0 0 0.1 \nrpy: 0 -0 0"]
+"deposition_mount" -> "deposition_frame"
+"dkp_link_2" -> "dkp_link_2_black_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_link_2_black_fixed" -> "dkp_link_2_black"
+"dkp_link_2" -> "dkp_link_2_gray_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_link_2_gray_fixed" -> "dkp_link_2_gray"
+"dkp_link_2" -> "dkp_link_2_orange_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_link_2_orange_fixed" -> "dkp_link_2_orange"
+"dkp_link_1" -> "dkp_link_1_black_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_link_1_black_fixed" -> "dkp_link_1_black"
+"dkp_link_1" -> "dkp_link_1_steel_fixed" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"dkp_link_1_steel_fixed" -> "dkp_link_1_steel"
+"base_link" -> "robot_base_mount" [label="xyz: 0 0 0.48 \nrpy: 0 -0 0"]
+"robot_base_mount" -> "robot_base"
+"robot_base" -> "base_link-base" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"base_link-base" -> "base"
+"robot_base" -> "joint_1" [label="xyz: 0 0 0.236 \nrpy: 3.14159 -0 0"]
+"joint_1" -> "link_1"
+"link_1" -> "joint_2" [label="xyz: 0.175 0.054 -0.339 \nrpy: 1.5708 -0 0"]
+"joint_2" -> "link_2"
+"link_2" -> "joint_3" [label="xyz: 0.89 0 -0.0975 \nrpy: 0 -0 0"]
+"joint_3" -> "link_3"
+"link_3" -> "joint_4" [label="xyz: 0.30805 -0.05 0.1515 \nrpy: 1.5708 -0 -1.5708"]
+"joint_4" -> "link_4"
+"link_4" -> "joint_5" [label="xyz: 0 0.04795 -0.72695 \nrpy: 0 1.5708 1.5708"]
+"joint_5" -> "link_5"
+"link_5" -> "joint_6" [label="xyz: 0.149 0 -0.04795 \nrpy: 1.5708 -0 -1.5708"]
+"joint_6" -> "link_6"
+"link_6" -> "link6-flange" [label="xyz: 0 0 -0.036 \nrpy: 0 1.5708 -0"]
+"link6-flange" -> "flange"
+"link_6" -> "link6-tool0" [label="xyz: 0 0 -0.036 \nrpy: 3.14159 1.22465e-16 3.14159"]
+"link6-tool0" -> "tool0"
+"tool0" -> "torch_mount" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"torch_mount" -> "torch"
+"torch" -> "torch_tcp_joint" [label="xyz: 0 0 0.3 \nrpy: 0 -0 0"]
+"torch_tcp_joint" -> "torch_tcp"
+"base_link" -> "robot_pedestal_joint" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"robot_pedestal_joint" -> "robot_pedestal"
+}
