@@ -1,0 +1,22 @@
+[workspace]
+channels = ['https://prefix.dev/robostack-jazzy', 'https://prefix.dev/conda-forge']
+name = "ros2_ws"
+platforms = ['win-64']
+version = "0.1.0"
+
+[tasks]
+
+[target.win.activation]
+scripts = ["install/setup.bat"]
+
+[activation.env]
+QT_ENABLE_HIGHDPI_SCALING = "0"
+QT_SCREEN_SCALE_FACTORS = "1"
+
+[dependencies]
+ros-jazzy-desktop = ">=0.11.0,<0.12"
+ros-dev-tools = ">=1.0.3,<2"
+ros-jazzy-rviz2 = ">=14.1.24,<15"
+ros-jazzy-robot-state-publisher = ">=3.3.4,<4"
+ros-jazzy-joint-state-publisher-gui = ">=2.4.3,<3"
+ros-jazzy-xacro = ">=2.1.1,<3"
