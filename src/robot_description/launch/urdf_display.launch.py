@@ -1,4 +1,5 @@
 from launch import LaunchDescription
+from launch.conditions import IfCondition
 from launch_ros.actions import Node
 from launch.substitutions import Command
 from launch_ros.substitutions import FindPackageShare
@@ -9,6 +10,14 @@ from launch_ros.parameter_descriptions import ParameterValue
 
 def generate_launch_description():
     declared_arguments = []
+
+    declared_arguments.append(
+        DeclareLaunchArgument(
+            "use_joint_state_publisher_gui",
+            default_value = "false",
+            description = "Launch the manual joint slider publisher.",
+        )
+    )
 
     declared_arguments.append(
         DeclareLaunchArgument(
@@ -78,6 +87,7 @@ def generate_launch_description():
     joint_state_publisher_node = Node(
         package = "joint_state_publisher_gui",
         executable = "joint_state_publisher_gui",
+        condition = IfCondition(LaunchConfiguration("use_joint_state_publisher_gui")),
         namespace = LaunchConfiguration('namespace'),
         parameters=[
             {"rate": 100}
