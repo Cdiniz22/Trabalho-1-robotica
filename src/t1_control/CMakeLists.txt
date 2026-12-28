@@ -48,6 +48,10 @@ install(TARGETS tf2_kdl fwdkin_kdl trajectory_publisher controller
   DESTINATION lib/${PROJECT_NAME}
 )
 
+install(
+  DIRECTORY launch
+  DESTINATION share/${PROJECT_NAME}
+)
 
 
 
