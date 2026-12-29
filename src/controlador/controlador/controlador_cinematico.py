@@ -32,7 +32,7 @@ class KinControl(Node):
         self.xd = None
         self.pose = None
         self.x_dot_d = None
-        self.K = np.diag([1.0, 1.0, 1.0, 1.0, 1.0, 1.0])  # Ganho de controle
+        self.K = np.diag([7.0, 7.0, 7.0, 7.0, 7.0, 7.0])  # Ganho de controle
 
     def jointstate_callback(self, msg):
         self.joint_positions = list(msg.position)
@@ -50,9 +50,10 @@ class KinControl(Node):
             msg.pose.orientation.z,
             msg.pose.orientation.w
     ])
-        rpy = Rotation.from_quat(quaternion).as_euler('xyz')
+        #rpy = Rotation.from_quat(quaternion).as_euler('xyz')
 
-        self.xd = np.concatenate((position, rpy))
+        #self.xd = np.concatenate((position, rpy))
+        self.xd = (position, Rotation.from_quat(quaternion))
 
 
     def x_dot_d_callback(self, msg):
@@ -78,9 +79,10 @@ class KinControl(Node):
             msg.pose.orientation.w
         ])
 
-        rpy = Rotation.from_quat(quaternion).as_euler('xyz')
+        #rpy = Rotation.from_quat(quaternion).as_euler('xyz')
 
-        self.pose = np.concatenate((position, rpy))
+        #self.pose = np.concatenate((position, rpy))
+        self.pose = (position, Rotation.from_quat(quaternion))
 
     def jac_callback(self, msg):
         if len(msg.data) != 48:
@@ -99,7 +101,19 @@ class KinControl(Node):
             self.x_dot_d is None):
             return
 
-        self.u = self.pinv @ self.K @ (self.xd - self.pose)
+        pd, Rd = self.xd
+        p, R = self.pose
+        e_position = pd - p
+        #   Re * R = Rd   =>   Re = Rd * R^T   (expresso no frame da base)
+        e_orientation  = (Rd * R.inv()).as_rotvec() 
+        e = np.concatenate((e_position, e_orientation))
+        self.u = self.pinv @ self.K @ e
+        #self.u = self.pinv @ (self.x_dot_d + self.K @ e)
+
+        self.get_logger().info(
+        f'|ep|={np.linalg.norm(e_position):.4f} |eo|={np.linalg.norm(e_orientation):.4f}',
+        throttle_duration_sec=0.5)
+
         msg = Float64MultiArray()
         msg.data = self.u.tolist()
         self.publisher_.publish(msg)
