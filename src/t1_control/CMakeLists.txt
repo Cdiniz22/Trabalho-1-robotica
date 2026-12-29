@@ -39,12 +39,8 @@ add_executable(trajectory_publisher src/trajectory_publisher.cpp)
 ament_target_dependencies(trajectory_publisher rclcpp geometry_msgs)
 target_link_libraries(trajectory_publisher orocos-kdl)
 
-add_executable(controller src/controller.cpp)
-ament_target_dependencies(controller rclcpp geometry_msgs sensor_msgs std_msgs kdl_parser urdf)
-target_link_libraries(controller orocos-kdl)
 
-
-install(TARGETS tf2_kdl fwdkin_kdl trajectory_publisher controller
+install(TARGETS tf2_kdl fwdkin_kdl trajectory_publisher
   DESTINATION lib/${PROJECT_NAME}
 )
 
