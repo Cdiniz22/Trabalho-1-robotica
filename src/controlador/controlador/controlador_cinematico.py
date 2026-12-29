@@ -32,7 +32,7 @@ class KinControl(Node):
         self.xd = None
         self.pose = None
         self.x_dot_d = None
-        self.K = np.diag([7.0, 7.0, 7.0, 7.0, 7.0, 7.0])  # Ganho de controle
+        self.K = np.diag([15.0, 15.0, 15.0, 15.0, 15.0, 15.0])  # Ganho de controle
 
     def jointstate_callback(self, msg):
         self.joint_positions = list(msg.position)
