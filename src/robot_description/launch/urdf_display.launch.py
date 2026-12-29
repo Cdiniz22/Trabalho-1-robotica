@@ -120,11 +120,19 @@ def generate_launch_description():
             ('/tf_static', 'tf_static')
         ]
     )
+    planta_node = Node(
+        package = "controlador",
+        executable = "planta_node",
+        namespace = LaunchConfiguration('namespace'),
+        output = "both",
+    )
+    
 
     nodes_to_start = [
         joint_state_publisher_node,
         robot_state_publisher_node,
         rviz_node,
+        planta_node,
     ]
 
     return LaunchDescription(declared_arguments + nodes_to_start)
