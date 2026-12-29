@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://ros.org/wiki/xacro">
   <!-- DKP-400: mesa 2R (E1 = inclinação, E2 = giro do prato)
-       h_tilt : altura do eixo de inclinação acima de Ftb      [CONFERIR NA FOLHA]
-       d_face : do eixo de inclinação até a face do prato (z)  [CONFERIR NA FOLHA]
+       h_tilt : altura do eixo de inclinação acima de Ftb      (0.510, dado do professor)
+       d_face : do eixo de inclinação até a face do prato (z)  (0.347, dado do professor)
        Com juntas em zero: prato a h_tilt + d_face acima de Ftb (default 0.857 m)
 
        A geometria é apenas ilustrativa (primitivas), não é o desenho do fabricante. -->
@@ -42,7 +42,7 @@
   </xacro:macro>
 
   <xacro:macro name="kuka_dkp400" params="prefix parent *origin
-               h_tilt:=0.750 d_face:=0.107 r_face:=0.25">
+               h_tilt:=0.510 d_face:=0.347 r_face:=0.25">
 
     <!-- Topo da viga: fica abaixo do prato mesmo com E1 em ±90° -->
     <xacro:property name="h_beam" value="${h_tilt - r_face - 0.03}"/>
@@ -89,10 +89,13 @@
       <xacro:insert_block name="origin"/>
     </joint>
 
-    <!-- E1: inclinação em torno de x de Ftb -->
+    <!-- E1: inclinação. Origem girada de 180° em z e eixo -x (macro do professor):
+         em Ftb, o eixo continua sendo +x -->
     <link name="${prefix}dkp_link_1">
       <!-- berço -->
       <xacro:dkp_box xyz="0 0 -0.0115" size="0.50 0.30 0.117" color="dkp_gray"/>
+      <!-- coluna entre o colar e o prato -->
+      <xacro:dkp_cyl xyz="0 0 ${(d_face+0.027)/2}" radius="0.10" length="${d_face-0.107}" color="dkp_gray"/>
     </link>
     <xacro:dkp_layer name="${prefix}dkp_link_1_steel" parent="${prefix}dkp_link_1">
       <visuals>
@@ -111,9 +114,9 @@
     <joint name="${prefix}dkp_joint_1" type="revolute">
       <parent link="${prefix}dkp_base"/>
       <child link="${prefix}dkp_link_1"/>
-      <origin xyz="0 0 ${h_tilt}" rpy="0 0 0"/>
-      <axis xyz="1 0 0"/>
-      <limit lower="${-pi/2}" upper="${pi/2}" effort="1000" velocity="1.0"/>
+      <origin xyz="0 0 ${h_tilt}" rpy="0 0 ${pi}"/>
+      <axis xyz="-1 0 0"/>
+      <limit lower="${-pi/2}" upper="${pi/2}" effort="1000" velocity="${60*pi/180}"/>
     </joint>
 
     <!-- E2: giro do prato. Frame do link_2 = face do prato (Ft,link2) -->
@@ -147,7 +150,7 @@
       <child link="${prefix}dkp_link_2"/>
       <origin xyz="0 0 ${d_face}" rpy="0 0 0"/>
       <axis xyz="0 0 1"/>
-      <limit lower="${-185*pi/180}" upper="${185*pi/180}" effort="1000" velocity="1.0"/>
+      <limit lower="${-185*pi/180}" upper="${185*pi/180}" effort="1000" velocity="${90*pi/180}"/>
     </joint>
   </xacro:macro>
 </robot>

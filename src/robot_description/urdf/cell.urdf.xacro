@@ -46,11 +46,16 @@
     <origin xyz="0 0 0.1" rpy="0 0 0"/>
   </joint>
 
-  <!-- Tocha: PROVISÓRIA, reta, 0.30 m ao longo de z do tool0 -->
+  <!-- Tocha Fronius: valores do macro fronius_torch do professor, a partir do tool0 -->
   <link name="torch">
+    <!-- corpo e bico: desenho ilustrativo, termina na ponta da tocha -->
     <visual>
-      <origin xyz="0 0 0.15"/>
-      <geometry><cylinder radius="0.02" length="0.30"/></geometry>
+      <origin xyz="-0.0333 0 0.1811" rpy="0 -0.1816 0"/>
+      <geometry><cylinder radius="0.02" length="0.368"/></geometry>
+    </visual>
+    <visual>
+      <origin xyz="-0.0331 0 0.4121" rpy="0 ${33.86*pi/180} 0"/>
+      <geometry><cylinder radius="0.01" length="0.12"/></geometry>
     </visual>
   </link>
   <joint name="torch_mount" type="fixed">
@@ -62,6 +67,6 @@
   <joint name="torch_tcp_joint" type="fixed">
     <parent link="torch"/>
     <child link="torch_tcp"/>
-    <origin xyz="0 0 0.30" rpy="0 0 0"/>
+    <origin xyz="0.000361 0 0.461877" rpy="0 ${33.86*pi/180} 0"/>
   </joint>
 </robot>
