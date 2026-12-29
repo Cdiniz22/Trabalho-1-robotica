@@ -26,6 +26,7 @@ setup(
         'console_scripts': [
             'jacobian_node = controlador.jacobian_node:main',
             'kinematic_controller = controlador.controlador_cinematico:main',
+            'planta_node = controlador.planta_node:main',
         ],
     },
 )
